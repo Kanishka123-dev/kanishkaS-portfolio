@@ -1,0 +1,12 @@
+{
+    "name": "Kanishka S — Flutter Developer",
+    "short_name": "Kanishka S",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0D1117",
+    "theme_color": "#0D1117",
+    "description": "Associate Flutter Developer portfolio.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": []
+}
